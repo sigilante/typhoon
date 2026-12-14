@@ -65,7 +65,7 @@ WORKSPACES = {
     },
     "nockchain": {
         "git_url": "https://github.com/nockchain/nockchain",
-        "ref": "ed1edfc",
+        "ref": "2d3287f",
         "description": "Nockchain standard library",
         "root_path": "hoon",
     },
